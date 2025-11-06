@@ -1,0 +1,8 @@
+public class AutoUnboxingSum {
+    public static void main(String[] args) {
+        Integer num1 = 10;  // Autoboxing
+        Integer num2 = 20;
+        int sum = num1 + num2; // Unboxing
+        System.out.println("Sum of " + num1 + " and " + num2 + " is: " + sum);
+    }
+}
